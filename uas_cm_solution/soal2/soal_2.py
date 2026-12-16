@@ -1,10 +1,3 @@
-"""
-Soal 2 - Penugasan asisten praktikum (d2 = 1).
-  a. Branch and bound dengan matriks tereduksi (konvensi soal).
-  b. Program dinamis f(k, S) + pembanding brute force.
-
-Jalankan: python soal_2.py
-"""
 from itertools import combinations, permutations
 
 INF = float("inf")
