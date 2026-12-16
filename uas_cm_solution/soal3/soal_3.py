@@ -1,14 +1,3 @@
-"""
-Soal 3 - Route planning layanan ambulan (d3 = 4, tol B-T = 2*d3 + 4 = 12).
-  a. UCS dan A* (f = g + h) dengan konvensi soal.
-  b. h*(n) dengan Dijkstra, cek admissible, analisis h(B) untuk d3 = 0..9.
-
-Konvensi: agenda berisi jalur; anak dibangkitkan menurut abjad; jalur tidak boleh memuat
-simpul yang sama dua kali; bila nilai pembanding sama, jalur yang lebih dulu masuk agenda
-didahulukan; solusi diumumkan saat T diambil dari agenda.
-
-Jalankan: python soal_3.py
-"""
 import heapq
 
 H = {"S": 12, "A": 10, "B": 15, "C": 8, "D": 14, "E": 5, "T": 0}
