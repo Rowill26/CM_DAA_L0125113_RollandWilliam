@@ -19,7 +19,3 @@ https://github.com/Rowill26/Perbandingan-Algoritma-Gale-Shapley-dan-Boston-Mecha
 Kebutuhan: Python 3.13 dan NumPy (`pip install -r requirements.txt`).
 Di Windows, kalau karakter seperti ĉ, ∞, atau ∅ tidak tampil dengan benar, jalankan dulu
 `$env:PYTHONIOENCODING="utf-8"` di PowerShell.
-
-## Gambar
-
-`python gambar/buat_gambar.py` membangkitkan gambar pohon/graf Soal 2–4 (PNG, 200 dpi) di folder `gambar/` langsung dari skrip solusi.
