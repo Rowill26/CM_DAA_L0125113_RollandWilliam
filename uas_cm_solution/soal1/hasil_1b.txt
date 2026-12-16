@@ -1,0 +1,37 @@
+======================================================================
+BAGIAN 1 - KODE ASLI AI DENGAN MASUKAN PEMICU
+======================================================================
+
+[Kesalahan 1 - baris 8, i = mid] Q, K = 15 (K_Q varian d1 = 3)
+   i = 0, j = 11, mid = 0, A[mid] = 2
+   i = 0, j = 11, mid = 0, A[mid] = 2
+   i = 0, j = 11, mid = 0, A[mid] = 2
+   i = 0, j = 11, mid = 0, A[mid] = 2
+   i = 0, j = 11, mid = 0, A[mid] = 2
+   -> TIDAK BERHENTI (dihentikan paksa setelah 5 iterasi)
+
+[Kesalahan 2 - baris 4, pembagian nol saat A[j] == A[i]]
+   A = [5], K = 5   -> ZeroDivisionError: integer division or modulo by zero
+   A = [4, 4, 4], K = 4 -> ZeroDivisionError: integer division or modulo by zero
+
+[Kesalahan 3 - baris 3-5, tidak ada cek A[i] <= K <= A[j]]
+   P, K = 200 (lebih besar dari A[j]) -> IndexError: list index out of range
+      mid = 0 + 11*(200-12)//(93-12) = 25  (indeks valid hanya 0..11)
+   Q, K = 1 (lebih kecil dari A[i]) -> -1
+      mid = 0 + 11*(1-2)//(2048-2) = -1 -> A[-1] = 2048 (indeks negatif Python,
+      diam-diam membaca elemen terakhir; hasil -1 benar hanya kebetulan)
+
+======================================================================
+BAGIAN 2 - KODE PERBAIKAN (indeks 0; tambah 1 untuk indeks soal)
+======================================================================
+   P        K =   56 ->   6 (indeks soal = 7)  harapan   6  LULUS
+   Q        K =   15 ->   9 (indeks soal = 10) harapan   9  LULUS
+   P        K =   50 ->  -1                    harapan  -1  LULUS
+   Q        K =   13 ->  -1                    harapan  -1  LULUS
+   P        K =  200 ->  -1                    harapan  -1  LULUS
+   Q        K =    1 ->  -1                    harapan  -1  LULUS
+   [5]      K =    5 ->   0 (indeks soal = 1)  harapan   0  LULUS
+   [4,4,4]  K =    4 ->   0 (indeks soal = 1)  harapan   0  LULUS
+   []       K =    3 ->  -1                    harapan  -1  LULUS
+
+   Uji menyeluruh semua K dari min-5 sampai max+5 pada P dan Q: LULUS
