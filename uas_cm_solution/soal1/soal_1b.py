@@ -1,7 +1,3 @@
-"""
-Bagian 1: kode asli (persis seperti di soal) diuji dengan masukan pemicu tiap kesalahan. Perulangan tak berhenti dideteksi dengan batas iterasi (bukan menunggu selamanya).
-Bagian 2: kode yang sudah diperbaiki + bukti eksekusi untuk K_P = 56, K_Q = 15, dan nilai yang tidak ada di larik.
-"""
 
 P = [12, 19, 27, 33, 41, 48, 56, 62, 70, 77, 85, 93]
 Q = [2, 3, 5, 6, 8, 9, 11, 12, 14, 15, 17, 2048]
